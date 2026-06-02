@@ -1,0 +1,251 @@
+
+:root {
+    --color-primario: #1e3a8a;    
+    --color-secundario: #3b82f6;  
+    --color-fondo: #f8fafc;       
+    --color-superficie: #ffffff;  
+    --color-texto: #1e293b;       
+    --color-texto-mutado: #64748b;
+    --color-borde: #e2e8f0;       
+    --fuente-titulos: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --fuente-cuerpo: Georgia, Cambria, "Times New Roman", Times, serif; 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--fuente-cuerpo);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.7;
+    font-size: 18px; 
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+header {
+    background-color: var(--color-primario);
+    color: var(--color-superficie);
+    padding: 50px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--color-secundario);
+}
+
+.logo-universidad {
+    max-width: 160px;
+    height: auto;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+header h1 {
+    font-family: var(--fuente-titulos);
+    font-size: 2.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+header .autor {
+    font-family: var(--fuente-titulos);
+    font-size: 1.1rem;
+    color: #93c5fd; 
+    font-weight: 400;
+}
+
+
+.navegacion {
+    background-color: var(--color-superficie);
+    padding: 15px 0;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.enlace-inicio {
+    font-family: var(--fuente-titulos);
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.enlace-inicio:hover {
+    color: var(--color-secundario);
+}
+
+
+.presentacion {
+    background-color: var(--color-superficie);
+    padding: 40px 0;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.presentacion h2 {
+    font-family: var(--fuente-titulos);
+    font-size: 1.6rem;
+    color: var(--color-primario);
+    margin-bottom: 15px;
+}
+
+
+main h2 {
+    font-family: var(--fuente-titulos);
+    font-size: 1.8rem;
+    color: var(--color-primario);
+    margin-bottom: 25px;
+    border-left: 5px solid var(--color-secundario);
+    padding-left: 12px;
+}
+
+.lista-temas {
+    display: block; 
+}
+
+.tarjeta-tema {
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-tema:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-tema h3 {
+    font-family: var(--fuente-titulos);
+    font-size: 1.4rem;
+    color: var(--color-texto);
+    margin-bottom: 12px;
+}
+
+.tarjeta-tema .resumen {
+    color: var(--color-texto-mutado);
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.boton-leer {
+    display: inline-block;
+    font-family: var(--fuente-titulos);
+    background-color: var(--color-primario);
+    color: var(--color-superficie);
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+.boton-leer:hover {
+    background-color: var(--color-secundario);
+}
+
+.multimedia-tarjeta {
+    text-align: center;  
+    margin-bottom: 20px;  
+    max-width: 100%;      
+}
+
+.multimedia-tarjeta .imagen-adaptable {
+    max-height: 250px;    
+    width: auto;          
+    object-fit: cover;   
+}
+
+.contenido-articulo {
+    margin-top: 40px;
+}
+
+.seccion-bloque {
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    padding: 35px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.seccion-bloque h2 {
+    font-family: var(--fuente-titulos);
+    font-size: 1.5rem;
+    color: var(--color-primario);
+    margin-bottom: 20px;
+    border-left: none;
+    padding-left: 0;
+    border-bottom: 2px solid var(--color-borde);
+    padding-bottom: 8px;
+}
+
+.seccion-bloque p {
+    margin-bottom: 18px;
+}
+
+.multimedia {
+    text-align: center;
+    background-color: #f1f5f9;
+}
+
+.imagen-adaptable {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid var(--color-borde);
+}
+
+.pie-foto {
+    font-family: var(--fuente-titulos);
+    font-size: 0.9rem;
+    color: var(--color-texto-mutado);
+    margin-top: 10px;
+    margin-bottom: 0 !important;
+}
+
+blockquote {
+    background-color: #eff6ff; 
+    border-left: 4px solid var(--color-secundario);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 1.05rem;
+}
+
+.reflexion h3 {
+    font-family: var(--fuente-titulos);
+    font-size: 1.2rem;
+    color: var(--color-texto);
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.volver-abajo {
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+footer {
+    background-color: var(--color-primario);
+    color: #94a3b8;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 60px;
+    font-family: var(--fuente-titulos);
+    font-size: 0.9rem;
+    border-top: 4px solid var(--color-secundario);
+}
